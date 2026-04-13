@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Aplicación Web API</title>
+
+<link rel="stylesheet" href="css/estilos.css">
+
+</head>
+
+<body>
+
+<h1>Aplicación Web - Consulta de Usuarios</h1>
+
+<p>Esta aplicación consume una API externa para mostrar información de usuarios.</p>
+
+<input type="text" id="buscar" placeholder="Buscar usuario">
+
+<br><br>
+
+<button onclick="buscarUsuario()">Buscar Usuario</button>
+<button onclick="obtenerUsuarios()">Mostrar Usuarios</button>
+
+<h2>Lista de Usuarios</h2>
+
+<ul id="lista"></ul>
+
+<script src="js/api.js"></script>
+
+</body>
+
+</html>
